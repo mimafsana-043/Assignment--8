@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "image": "https://cdn.simpleicons.org/spotify/1DB954",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "description": "Stream millions of songs, podcasts, and playlists.",
+    "size": 48,
+    "reviews": 21345000,
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 450000 },
+      { "name": "2 star", "count": 320000 },
+      { "name": "3 star", "count": 650000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 17400000 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://cdn.simpleicons.org/youtube/FF0000",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "description": "Watch, upload, and share videos anytime, anywhere.",
+    "size": 75,
+    "reviews": 40400000,
+    "ratingAvg": 4.4,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 900000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 1300000 },
+      { "name": "4 star", "count": 5500000 },
+      { "name": "5 star", "count": 32400000 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://cdn.simpleicons.org/whatsapp/25D366",
+    "title": "WhatsApp Messenger",
+    "companyName": "Meta Platforms Inc.",
+    "description": "Free, fast, and secure messaging and calling for everyone.",
+    "size": 42,
+    "reviews": 98000000,
+    "ratingAvg": 4.3,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 2400000 },
+      { "name": "2 star", "count": 1200000 },
+      { "name": "3 star", "count": 3500000 },
+      { "name": "4 star", "count": 16000000 },
+      { "name": "5 star", "count": 75000000 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://cdn.simpleicons.org/instagram/E4405F",
+    "title": "Instagram",
+    "companyName": "Meta Platforms Inc.",
+    "description": "Share photos, reels, and stories with your friends and the world.",
+    "size": 60,
+    "reviews": 92000000,
+    "ratingAvg": 4.1,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 6000000 },
+      { "name": "2 star", "count": 3500000 },
+      { "name": "3 star", "count": 9000000 },
+      { "name": "4 star", "count": 18000000 },
+      { "name": "5 star", "count": 55500000 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://cdn.simpleicons.org/facebook/1877F2",
+    "title": "Facebook",
+    "companyName": "Meta Platforms Inc.",
+    "description": "Connect with friends, family, and communities across the world.",
+    "size": 70,
+    "reviews": 122000000,
+    "ratingAvg": 4.0,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 10000000 },
+      { "name": "2 star", "count": 7000000 },
+      { "name": "3 star", "count": 12000000 },
+      { "name": "4 star", "count": 25000000 },
+      { "name": "5 star", "count": 68000000 }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "https://cdn.simpleicons.org/telegram/26A5E4",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "description": "Fast, secure messaging and file sharing with cloud sync.",
+    "size": 40,
+    "reviews": 18000000,
+    "ratingAvg": 4.7,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 250000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 2800000 },
+      { "name": "5 star", "count": 14500000 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://cdn.simpleicons.org/discord/5865F2",
+    "title": "Discord",
+    "companyName": "Discord Inc.",
+    "description": "Hang out, chat, and create communities around your interests.",
+    "size": 90,
+    "reviews": 16000000,
+    "ratingAvg": 4.5,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 350000 },
+      { "name": "2 star", "count": 220000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 2700000 },
+      { "name": "5 star", "count": 12500000 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://cdn.simpleicons.org/netflix/E50914",
+    "title": "Netflix",
+    "companyName": "Netflix Inc.",
+    "description": "Stream your favorite shows, movies, and documentaries anytime.",
+    "size": 120,
+    "reviews": 45000000,
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 1000000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 1100000 },
+      { "name": "4 star", "count": 9000000 },
+      { "name": "5 star", "count": 33300000 }
+    ]
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "image": "https://cdn.simpleicons.org/spotify/1DB954",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "description": "Stream millions of songs, podcasts, and playlists from around the world.",
+    "size": 48,
+    "reviews": "21.3M",
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": "450K" },
+      { "name": "2 star", "count": "320K" },
+      { "name": "3 star", "count": "650K" },
+      { "name": "4 star", "count": "2.5M" },
+      { "name": "5 star", "count": "17.4M" }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://cdn.simpleicons.org/youtube/FF0000",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "description": "Watch, upload, and share videos anytime, anywhere.",
+    "size": 75,
+    "reviews": "40.4M",
+    "ratingAvg": 4.4,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": "900K" },
+      { "name": "2 star", "count": "600K" },
+      { "name": "3 star", "count": "1.3M" },
+      { "name": "4 star", "count": "5.5M" },
+      { "name": "5 star", "count": "32.4M" }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://cdn.simpleicons.org/whatsapp/25D366",
+    "title": "WhatsApp Messenger",
+    "companyName": "Meta Platforms Inc.",
+    "description": "Free, fast, and secure messaging and calling for everyone.",
+    "size": 42,
+    "reviews": "98M",
+    "ratingAvg": 4.3,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": "2.4M" },
+      { "name": "2 star", "count": "1.2M" },
+      { "name": "3 star", "count": "3.5M" },
+      { "name": "4 star", "count": "16M" },
+      { "name": "5 star", "count": "75M" }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://cdn.simpleicons.org/instagram/E4405F",
+    "title": "Instagram",
+    "companyName": "Meta Platforms Inc.",
+    "description": "Share photos, reels, and stories with your friends and the world.",
+    "size": 60,
+    "reviews": "92M",
+    "ratingAvg": 4.1,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": "6M" },
+      { "name": "2 star", "count": "3.5M" },
+      { "name": "3 star", "count": "9M" },
+      { "name": "4 star", "count": "18M" },
+      { "name": "5 star", "count": "55.5M" }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://cdn.simpleicons.org/facebook/1877F2",
+    "title": "Facebook",
+    "companyName": "Meta Platforms Inc.",
+    "description": "Connect with friends, family, and communities across the world.",
+    "size": 70,
+    "reviews": "122M",
+    "ratingAvg": 4.0,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": "10M" },
+      { "name": "2 star", "count": "7M" },
+      { "name": "3 star", "count": "12M" },
+      { "name": "4 star", "count": "25M" },
+      { "name": "5 star", "count": "68M" }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "https://cdn.simpleicons.org/tiktok/000000",
+    "title": "TikTok",
+    "companyName": "ByteDance Ltd.",
+    "description": "Create, share, and watch short videos with your favorite creators.",
+    "size": 85,
+    "reviews": "45M",
+    "ratingAvg": 4.6,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": "1M" },
+      { "name": "2 star", "count": "700K" },
+      { "name": "3 star", "count": "1.5M" },
+      { "name": "4 star", "count": "8M" },
+      { "name": "5 star", "count": "34M" }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://cdn.simpleicons.org/x/000000",
+    "title": "X (Twitter)",
+    "companyName": "X Corp.",
+    "description": "Share your thoughts and stay informed with trending news worldwide.",
+    "size": 54,
+    "reviews": "31M",
+    "ratingAvg": 3.9,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": "2.5M" },
+      { "name": "2 star", "count": "1.8M" },
+      { "name": "3 star", "count": "4M" },
+      { "name": "4 star", "count": "9.5M" },
+      { "name": "5 star", "count": "13.2M" }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://cdn.simpleicons.org/snapchat/FFFC00",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "description": "Snap, chat, and share moments instantly with your friends.",
+    "size": 56,
+    "reviews": "29M",
+    "ratingAvg": 4.2,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": "1.8M" },
+      { "name": "2 star", "count": "1.2M" },
+      { "name": "3 star", "count": "3M" },
+      { "name": "4 star", "count": "8.5M" },
+      { "name": "5 star", "count": "14.5M" }
+    ]
+  },
+  {
+    "id": 9,
+    "image": "https://cdn.simpleicons.org/telegram/26A5E4",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "description": "Fast, secure messaging and file sharing with cloud sync.",
+    "size": 40,
+    "reviews": "18M",
+    "ratingAvg": 4.7,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": "400K" },
+      { "name": "2 star", "count": "250K" },
+      { "name": "3 star", "count": "600K" },
+      { "name": "4 star", "count": "2.8M" },
+      { "name": "5 star", "count": "14.5M" }
+    ]
+  },
+  {
+    "id": 10,
+    "image": "https://cdn.simpleicons.org/discord/5865F2",
+    "title": "Discord",
+    "companyName": "Discord Inc.",
+    "description": "Hang out, chat, and create communities around your interests.",
+    "size": 90,
+    "reviews": "16M",
+    "ratingAvg": 4.5,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": "350K" },
+      { "name": "2 star", "count": "220K" },
+      { "name": "3 star", "count": "500K" },
+      { "name": "4 star", "count": "2.7M" },
+      { "name": "5 star", "count": "12.5M" }
+    ]
+  },
+  {
+    "id": 11,
+    "image": "https://cdn.simpleicons.org/netflix/E50914",
+    "title": "Netflix",
+    "companyName": "Netflix Inc.",
+    "description": "Stream your favorite shows, movies, and documentaries anytime.",
+    "size": 120,
+    "reviews": "45M",
+    "ratingAvg": 4.5,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": "1M" },
+      { "name": "2 star", "count": "600K" },
+      { "name": "3 star", "count": "1.1M" },
+      { "name": "4 star", "count": "9M" },
+      { "name": "5 star", "count": "33.3M" }
+    ]
+  },
+  {
+    "id": 12,
+    "image": "https://cdn.simpleicons.org/primevideo/00A8E1",
+    "title": "Amazon Prime Video",
+    "companyName": "Amazon Mobile LLC",
+    "description": "Watch TV shows and movies, including Amazon Originals.",
+    "size": 110,
+    "reviews": "22M",
+    "ratingAvg": 4.4,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": "800K" },
+      { "name": "2 star", "count": "500K" },
+      { "name": "3 star", "count": "900K" },
+      { "name": "4 star", "count": "5.5M" },
+      { "name": "5 star", "count": "14.3M" }
+    ]
+  },
+  {
+    "id": 13,
+    "image": "https://cdn.simpleicons.org/zoom/2D8CFF",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications",
+    "description": "Video meetings, chat, and collaboration made simple.",
+    "size": 60,
+    "reviews": "15M",
+    "ratingAvg": 4.3,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": "600K" },
+      { "name": "2 star", "count": "400K" },
+      { "name": "3 star", "count": "900K" },
+      { "name": "4 star", "count": "3.5M" },
+      { "name": "5 star", "count": "9.5M" }
+    ]
+  },
+  {
+    "id": 14,
+    "image": "https://cdn.simpleicons.org/slack/4A154B",
+    "title": "Slack",
+    "companyName": "Slack Technologies LLC",
+    "description": "Messaging app for teams to communicate and collaborate effectively.",
+    "size": 65,
+    "reviews": "8M",
+    "ratingAvg": 4.3,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": "250K" },
+      { "name": "2 star", "count": "150K" },
+      { "name": "3 star", "count": "400K" },
+      { "name": "4 star", "count": "2.1M" },
+      { "name": "5 star", "count": "5.2M" }
+    ]
+  },
+  {
+    "id": 15,
+    "image": "https://cdn.simpleicons.org/notion/000000",
+    "title": "Notion",
+    "companyName": "Notion Labs Inc.",
+    "description": "All-in-one workspace for notes, tasks, wikis, and databases.",
+    "size": 55,
+    "reviews": "3.8M",
+    "ratingAvg": 4.6,
+    "downloads": "50M",
+    "ratings": [
+      { "name": "1 star", "count": "70K" },
+      { "name": "2 star", "count": "40K" },
+      { "name": "3 star", "count": "150K" },
+      { "name": "4 star", "count": "600K" },
+      { "name": "5 star", "count": "2.9M" }
+    ]
+  },
+  {
+    "id": 16,
+    "image": "https://cdn.simpleicons.org/googlemaps/4285F4",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "description": "Find places, get directions, and navigate the world easily.",
+    "size": 90,
+    "reviews": "100M",
+    "ratingAvg": 4.7,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": "2.5M" },
+      { "name": "2 star", "count": "1.8M" },
+      { "name": "3 star", "count": "3.2M" },
+      { "name": "4 star", "count": "21M" },
+      { "name": "5 star", "count": "72M" }
+    ]
+  },
+  {
+    "id": 17,
+    "image": "https://cdn.simpleicons.org/canva/00C4CC",
+    "title": "Canva",
+    "companyName": "Canva Inc.",
+    "description": "Create stunning designs, presentations, and social media posts easily.",
+    "size": 85,
+    "reviews": "12M",
+    "ratingAvg": 4.8,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": "200K" },
+      { "name": "2 star", "count": "100K" },
+      { "name": "3 star", "count": "300K" },
+      { "name": "4 star", "count": "2.5M" },
+      { "name": "5 star", "count": "9.2M" }
+    ]
+  },
+  {
+    "id": 18,
+    "image": "https://cdn.simpleicons.org/duolingo/58CC02",
+    "title": "Duolingo",
+    "companyName": "Duolingo",
+    "description": "Learn languages for free with fun, bite-sized lessons.",
+    "size": 40,
+    "reviews": "9.5M",
+    "ratingAvg": 4.7,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": "250K" },
+      { "name": "2 star", "count": "120K" },
+      { "name": "3 star", "count": "350K" },
+      { "name": "4 star", "count": "2M" },
+      { "name": "5 star", "count": "6.8M" }
+    ]
+  },
+  {
+    "id": 19,
+    "image": "https://cdn.simpleicons.org/ubereats/06C167",
+    "title": "Uber Eats",
+    "companyName": "Uber Technologies Inc.",
+    "description": "Order food and groceries from your favorite restaurants and stores.",
+    "size": 78,
+    "reviews": "15.5M",
+    "ratingAvg": 4.2,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": "700K" },
+      { "name": "2 star", "count": "500K" },
+      { "name": "3 star", "count": "800K" },
+      { "name": "4 star", "count": "4M" },
+      { "name": "5 star", "count": "9.5M" }
+    ]
+  },
+  {
+    "id": 20,
+    "image": "https://cdn.simpleicons.org/pinterest/E60023",
+    "title": "Pinterest",
+    "companyName": "Pinterest Inc.",
+    "description": "Discover new ideas and save what inspires you.",
+    "size": 50,
+    "reviews": "22M",
+    "ratingAvg": 4.6,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": "500K" },
+      { "name": "2 star", "count": "300K" },
+      { "name": "3 star", "count": "900K" },
+      { "name": "4 star", "count": "5.5M" },
+      { "name": "5 star", "count": "14.8M" }
+    ]
+  }
+]
